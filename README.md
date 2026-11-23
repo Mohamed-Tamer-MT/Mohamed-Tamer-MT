@@ -12,10 +12,9 @@
 
 <br/><br/><br/>
 
-<a href="https://mohamed-tamer-dev.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0d0000?style=for-the-badge&logo=vercel&logoColor=FF0033&labelColor=0d0000" alt="Portfolio"/></a>
-<a href="https://github.com/Mohamed-Tamer-MT"><img src="https://img.shields.io/badge/GITHUB-0d0000?style=for-the-badge&logo=github&logoColor=FF0033&labelColor=0d0000" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/mohamed-tamer-nassr"><img src="https://img.shields.io/badge/LINKEDIN-0d0000?style=for-the-badge&logo=linkedin&logoColor=FF0033&labelColor=0d0000" alt="LinkedIn"/></a>
+
 <a href="https://x.com/mohamed_tamer_9"><img src="https://img.shields.io/badge/X-0d0000?style=for-the-badge&logo=x&logoColor=FF0033&labelColor=0d0000" alt="X"/></a>
+<a href="https://www.linkedin.com/in/mohamed-tamer-nassr"><img src="https://img.shields.io/badge/LINKEDIN-0d0000?style=for-the-badge&logo=linkedin&logoColor=FF0033&labelColor=0d0000" alt="LinkedIn"/></a>
 <a href="mailto:mohamed.tamer.nassr@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0d0000?style=for-the-badge&logo=gmail&logoColor=FF0033&labelColor=0d0000" alt="Email"/></a>
 
 
