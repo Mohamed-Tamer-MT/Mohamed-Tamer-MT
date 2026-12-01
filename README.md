@@ -8,7 +8,7 @@
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=1800&pause=600&color=8B0000&center=true&vCenter=true&width=300&height=30&lines=THE+WINNER;MAN+OF+MISSIONS;MAN+OF+THE+FUTURE;ONE+DAY" alt="status" />
+<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&size=16&duration=1800&pause=600&color=8B0000&center=true&vCenter=true&width=300&height=30&lines=THE+WINNER;MAN+OF+MISSIONS;OUT+OF+THE+MATRIX;MAN+OF+THE+FUTURE;ONE+DAY" alt="status" />
 
 <br/><br/><br/>
 
